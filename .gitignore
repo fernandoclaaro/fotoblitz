@@ -1,0 +1,10 @@
+.superpowers/
+.venv/
+build/
+dist/
+models/*.onnx
+*.pt
+__pycache__/
+*.egg-info/
+.fotoblitz/
+.pytest_cache/
